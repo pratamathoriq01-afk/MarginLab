@@ -31,6 +31,9 @@ export const metadata: Metadata = {
     description: 'HPP Murni • Pricing Offline • Reverse-Margin Online • Proteksi Promo • AI Advisor',
     type: 'website',
   },
+  verification: {
+    google: 'ObAGx3SrdT8ILnRGmivOteZ4_Ia6zFQwJB8iyMMcwJ4',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
